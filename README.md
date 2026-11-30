@@ -1,4 +1,4 @@
-# Hi, I'm Maz Hatters 🐀
+# Hi, I'm Maz 🐀
 
 I'm a self-taught game developer learning through making—building small games, joining jams, and turning each project into a lesson for the next one.
 

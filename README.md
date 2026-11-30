@@ -32,8 +32,6 @@ A split-world puzzle platformer developed with Team Absolute Squeakers.
 
 Game source code and assets developed for the APU Game Jam.
 
-A public collection of smaller experiments.
-
 ## 🌱 Learning journey
 
 ### 2026
@@ -80,3 +78,7 @@ I'm working on stronger game mechanics, cleaner code, and a growing collection o
 ---
 
 I learn by shipping: every unfinished prototype, failed idea, and polished mechanic is part of the journey.
+
+---
+
+Still actively studying in 42KL as a Cadet
